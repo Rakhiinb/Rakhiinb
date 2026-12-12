@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi, I'm Rakhi Nathan Bertantra 👋</h1>
-  <h3>Aspiring Data Analyst • Business & Finance Enthusiast</h3>
+  <h3>Data Analytics • Business & Finance Enthusiast</h3>
   <p>Learning how to turn data into practical business and financial insights.</p>
 
   <a href="https://linkedin.com/in/rakhiinb">
@@ -23,7 +23,7 @@
 
 ### 🛠️ Tech Stack
 
-**Data Analytics & Visualization (Main Focus)**
+**Data Analytics & Visualization**
 <p>
   <img src="https://skillicons.dev/icons?i=python,sklearn" alt="Python & Scikit-Learn" />
 </p>
@@ -33,7 +33,7 @@
   <img src="https://img.shields.io/badge/Google_Looker_Studio-4285F4?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Looker Studio" />
 </p>
 
-**Web Development (Supporting Skills)**
+**Web Development**
 <p>
   <img src="https://skillicons.dev/icons?i=nextjs,ts,laravel,prisma" alt="Next.js, TypeScript, Laravel, Prisma" />
 </p>
