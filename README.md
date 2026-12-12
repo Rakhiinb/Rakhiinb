@@ -1,33 +1,29 @@
 <div align="center">
-  <h1>Hi there, I'm [Your Name] 👋</h1>
-  <h3>Data Analytics & Full-Stack Web Developer</h3>
-  <p>Turning raw data into business strategy and building full-stack web apps.</p>
+  <h1>Hi, I'm Rakhi Nathan Bertantra 👋</h1>
+  <h3>Aspiring Data Analyst • Business & Finance Enthusiast</h3>
+  <p>Learning how to turn data into practical business and financial insights.</p>
 
-  <!-- Social & Contact Badges (Replace with your links) -->
-  <a href="https://linkedin.com/in/YOUR_USERNAME">
+  <a href="https://linkedin.com/in/rakhiinb">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:rakhinathanb@example.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://yourportfolio.com">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </div>
 
 ---
 
 ### 🚀 About Me
-- 📊 Bridging **Data Analytics** and **Business Strategy** to drive data-backed decisions
-- 💻 Building scalable web applications with **Next.js, TypeScript, and Laravel**
-- 🌱 Currently exploring deeper intersections of **FinTech, Consulting, and Predictive Modeling**
-- 💬 Ask me about **data pipelines, full-stack architecture, or business metrics**
+- 📊 Currently learning **Data Analytics** and how to apply it to **business, finance, and consulting** problems
+- 🌱 Building up my hands-on project portfolio in data analysis and visualization
+- 💻 Also experienced with web development, though my main focus is on the data side
+- 🤝 Open to collaborating on beginner-to-intermediate data projects or discussing business case studies
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Data Analytics & BI**
+**Data Analytics & Visualization (Main Focus)**
 <p>
   <img src="https://skillicons.dev/icons?i=python,sklearn" alt="Python & Scikit-Learn" />
 </p>
@@ -37,7 +33,7 @@
   <img src="https://img.shields.io/badge/Google_Looker_Studio-4285F4?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Looker Studio" />
 </p>
 
-**Full-Stack Web Development**
+**Web Development (Supporting Skills)**
 <p>
   <img src="https://skillicons.dev/icons?i=nextjs,ts,laravel,prisma" alt="Next.js, TypeScript, Laravel, Prisma" />
 </p>
@@ -46,6 +42,6 @@
 
 ### 📈 GitHub Activity
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rakhiinb&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakhiinb&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
