@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi, I'm Rakhi Nathan Bertantra 👋</h1>
-  <h3>Data Analytics • Business & Finance Enthusiast</h3>
-  <p>Learn Enthusiast</p>
+  <h3>Learn Enthusiast</h3>
+  <p>Learning how to turn data into practical business and financial insights.</p>
 
   <a href="https://linkedin.com/in/rakhiinb">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
