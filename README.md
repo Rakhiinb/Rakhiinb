@@ -16,7 +16,7 @@
 ### Focus Areas
 - **Applied AI Engineering (Currently Building):** Learning and building LLM pipelines, structured outputs, RAG, agentic workflows, and evaluated AI APIs.
 - **Data Science & Tabular ML:** End-to-end data cleaning, feature engineering, gradient boosting, and leakage-free validation.
-- **Real-World Problem Solving:** Bridging technical builds with real business context — from client data research (**ShARE Unpad**) and leading **IFest 2026 Data Analysis Competition** (88 participants) to hackathons.
+- **Real-World Problem Solving:** Bridging technical builds with real business context — from client data research and competitions to hackathons.
 
 ---
 
